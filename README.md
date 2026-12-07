@@ -5,9 +5,9 @@
 
 A daily-verified directory of **LLM APIs you can use for free right now** — collected from OpenRouter, Nous Portal, and OpenCode Zen, and filtered to models that are genuinely zero-cost (both prompt and completion pricing at exactly zero, or an explicitly curated free tier).
 
-[![roster](https://img.shields.io/badge/models-15-informational?style=flat-square)](#free-models) [![updated](https://img.shields.io/badge/updated-2026-12-05-informational?style=flat-square)](#free-models) [![live data](https://img.shields.io/badge/live-llmroster.dev-4f7bd4?style=flat-square)](https://llmroster.dev)
+[![roster](https://img.shields.io/badge/models-14-informational?style=flat-square)](#free-models) [![updated](https://img.shields.io/badge/updated-2026-12-07-informational?style=flat-square)](#free-models) [![live data](https://img.shields.io/badge/live-llmroster.dev-4f7bd4?style=flat-square)](https://llmroster.dev)
 
-**15 free models** across **3 sources**. Last roster change 2026-12-05 18:00 UTC — the list above is confirmed against live source metadata every day, and only changes when that changes.
+**14 free models** across **3 sources**. Last roster change 2026-12-07 18:00 UTC — the list above is confirmed against live source metadata every day, and only changes when that changes.
 
 The models below churn constantly — providers add and drop free tiers weekly. The live site at [llmroster.dev](https://llmroster.dev) tracks additions and removals as they happen, with an [RSS feed](https://llmroster.dev/feed.xml) you can watch.
 
@@ -24,7 +24,6 @@ The models below churn constantly — providers add and drop free tiers weekly. 
 | [`nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning) | NVIDIA: Nemotron 3 Nano Omni (free) | 256k | text+image+audio+video->text | yes | OpenRouter |
 | [`nvidia/nemotron-3-ultra-550b-a55b`](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b) | NVIDIA: Nemotron 3 Ultra (free) | 1000k | text->text | yes | OpenRouter |
 | [`stealth/tinsel-alpha`](https://openrouter.ai/stealth/tinsel-alpha) | Tinsel Alpha | 1048k | text+image+file+audio+video->text | yes | OpenRouter, Nous Portal |
-| [`baidu/ernie-5.5-flash-preview`](https://openrouter.ai/baidu/ernie-5.5-flash-preview) | Baidu: ERNIE-5.5-Flash-Preview (free) | 1024k | text->text | yes | OpenRouter |
 | [`particle-ai/particle-1`](https://openrouter.ai/particle-ai/particle-1) | Particle AI: Particle-1 (free) | 1048k | text+image->text | yes | OpenRouter |
 | [`recursive/flint-v1.1`](https://openrouter.ai/recursive/flint-v1.1) | Recursive: Flint 1.1 (free) | 262k | text->text | yes | OpenRouter |
 | [`scaledown/toolcall`](https://openrouter.ai/scaledown/toolcall) | ScaleDown: Toolcall (free) | 1000k | text->text | yes | OpenRouter |
@@ -40,12 +39,13 @@ The models below churn constantly — providers add and drop free tiers weekly. 
 
 | Source | Models | What counts as free |
 | --- | --- | --- |
-| OpenRouter | 13 | aggregated free tiers, `:free` variant |
+| OpenRouter | 12 | aggregated free tiers, `:free` variant |
 | Nous Portal | 2 | direct from Nous Research |
 | OpenCode Zen | 1 | curated gateway, some contributor-gated |
 
 ## Recent changes
 
+- `2026-12-07` — **−1** removed
 - `2026-12-05` — **+1** added, **−1** removed
 - `2026-12-03` — **+4** added, **−2** removed
 - `2026-12-02` — **−1** removed
@@ -53,7 +53,6 @@ The models below churn constantly — providers add and drop free tiers weekly. 
 - `2026-11-27` — **−1** removed
 - `2026-11-25` — **−1** removed
 - `2026-11-24` — **−1** removed
-- `2026-11-23` — **+1** added, **−1** removed
 
 ## Using this
 
