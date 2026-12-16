@@ -5,9 +5,9 @@
 
 A daily-verified directory of **LLM APIs you can use for free right now** — collected from OpenRouter, Nous Portal, and OpenCode Zen, and filtered to models that are genuinely zero-cost (both prompt and completion pricing at exactly zero, or an explicitly curated free tier).
 
-[![roster](https://img.shields.io/badge/models-15-informational?style=flat-square)](#free-models) [![updated](https://img.shields.io/badge/updated-2026-12-14-informational?style=flat-square)](#free-models) [![live data](https://img.shields.io/badge/live-llmroster.dev-4f7bd4?style=flat-square)](https://llmroster.dev)
+[![roster](https://img.shields.io/badge/models-15-informational?style=flat-square)](#free-models) [![updated](https://img.shields.io/badge/updated-2026-12-16-informational?style=flat-square)](#free-models) [![live data](https://img.shields.io/badge/live-llmroster.dev-4f7bd4?style=flat-square)](https://llmroster.dev)
 
-**15 free models** across **3 sources**. Last roster change 2026-12-14 18:00 UTC — the list above is confirmed against live source metadata every day, and only changes when that changes.
+**15 free models** across **3 sources**. Last roster change 2026-12-16 18:00 UTC — the list above is confirmed against live source metadata every day, and only changes when that changes.
 
 The models below churn constantly — providers add and drop free tiers weekly. The live site at [llmroster.dev](https://llmroster.dev) tracks additions and removals as they happen, with an [RSS feed](https://llmroster.dev/feed.xml) you can watch.
 
@@ -24,9 +24,9 @@ The models below churn constantly — providers add and drop free tiers weekly. 
 | [`nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning) | NVIDIA: Nemotron 3 Nano Omni (free) | 256k | text+image+audio+video->text | yes | OpenRouter |
 | [`nvidia/nemotron-3-ultra-550b-a55b`](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b) | NVIDIA: Nemotron 3 Ultra (free) | 1000k | text->text | yes | OpenRouter |
 | [`z-ai/glm-5.3`](https://openrouter.ai/z-ai/glm-5.3) | Z.ai: GLM 5.3 (free) | 1048k | text->text | yes | OpenRouter |
-| [`meta/muse-ember-1.1`](https://openrouter.ai/meta/muse-ember-1.1) | Meta: Muse Ember 1.1 (free) | 1048k | text+image+file+audio+video->text | yes | OpenRouter |
 | [`recursive/flint-v1.1`](https://openrouter.ai/recursive/flint-v1.1) | Recursive: Flint 1.1 (free) | 262k | text->text | yes | OpenRouter |
 | [`scaledown/toolcall`](https://openrouter.ai/scaledown/toolcall) | ScaleDown: Toolcall (free) | 1000k | text->text | yes | OpenRouter |
+| [`scaledown/toolcall-fast`](https://openrouter.ai/scaledown/toolcall-fast) | ScaleDown: Toolcall Fast (free) | 100k | text->text | yes | OpenRouter |
 | [`google/gemma-4-26b-a4b-it`](https://openrouter.ai/google/gemma-4-26b-a4b-it) | Google: Gemma 4 26B A4B  (free) | 262k | text+image+video->text | yes | OpenRouter |
 | [`nvidia/nemotron-3.5-super-vl`](https://openrouter.ai/nvidia/nemotron-3.5-super-vl) | NVIDIA: Nemotron 3.5 Super VL (free) | 1000k | text+image+video->text | yes | OpenRouter |
 | `upstage/solar-mini-4-5` | Upstage: Solar Mini 4.5 (free) | 524k | text->text | yes | Nous Portal |
@@ -46,6 +46,7 @@ The models below churn constantly — providers add and drop free tiers weekly. 
 
 ## Recent changes
 
+- `2026-12-16` — **+1** added, **−1** removed
 - `2026-12-14` — **+2** added
 - `2026-12-10` — **−1** removed
 - `2026-12-08` — **+1** added, **−1** removed
@@ -53,7 +54,6 @@ The models below churn constantly — providers add and drop free tiers weekly. 
 - `2026-12-05` — **+1** added, **−1** removed
 - `2026-12-03` — **+4** added, **−2** removed
 - `2026-12-02` — **−1** removed
-- `2026-12-01` — **+1** added, **−1** removed
 
 ## Using this
 
